@@ -1,4 +1,4 @@
-# GenAI Research DocBot
+# Research PDF RAG Assistant
 
 Ask questions over your own PDFs using Retrieval-Augmented Generation with FastAPI, Streamlit, Chroma, Hugging Face embeddings, and an open-source LLM served through Hugging Face Router.
 
