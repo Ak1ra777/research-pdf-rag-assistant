@@ -1,0 +1,26 @@
+# Local environments and secrets
+.venv/
+.env
+.env.*
+!.env.example
+
+# Python cache/test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local IDE/project files
+.idea/
+.vscode/
+
+# Generated or private document/vector data
+data/chroma_db/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# OS files
+.DS_Store

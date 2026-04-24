@@ -1,0 +1,31 @@
+# --- Core Application ---
+fastapi
+uvicorn
+streamlit
+python-dotenv
+pydantic
+
+# --- AI & LLM Frameworks ---
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-huggingface
+langchain-chroma
+langgraph
+
+# --- Vector Database & Models ---
+chromadb
+openai
+sentence-transformers
+transformers
+torch  # Heavy, but needed for local embeddings
+
+# --- Data & File Handling ---
+pandas
+numpy
+pypdf
+requests
+
+# --- Tests ---
+pytest
