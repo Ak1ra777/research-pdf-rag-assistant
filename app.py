@@ -5,7 +5,7 @@ import requests
 
 # --- Configuration ---
 API_URL = os.getenv("DOCBOT_API_URL", "http://127.0.0.1:8000/api/v1/chat")
-st.set_page_config(page_title="GenAI DocBot", page_icon="🤖")
+st.set_page_config(page_title="Research PDF RAG Assistant", page_icon="🤖")
 
 
 def render_sources(sources: list[dict]) -> None:
